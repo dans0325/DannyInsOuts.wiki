@@ -1,1 +1,1 @@
-![Uploaded from pc](https://github.com/dans0325/Pics/issues/1)
+![Uploaded from Pc](https://cloud.githubusercontent.com/assets/14056607/9722112/64257b76-5575-11e5-95f3-d16f6595ee07.jpg)
