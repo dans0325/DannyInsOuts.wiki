@@ -13,7 +13,7 @@ Output: pins 4, 6, 10, 11, 12, 13 were used to connect the LCD screen
 
 ### Code
 
-[![](https://github.com/lagrandebuche/MTEC-2280/blob/master/TextBase.jpg?raw=true)
+[Code](https://github.com/dans0325/DannyInsOuts/blob/master/Text%20Based%20Game)
 
 ### Serial code
 
@@ -29,3 +29,5 @@ The code was stuck in loops and it was too fast to even read the string. so we h
 At one point we had one more bracket, which stopped the code and did not want to go to the next step.
 We had issues to make the buttons works and I am still a little bit confused of how it has been fixed.
 I really which that there was an intermediate class to learn coding before being thrown in this one.
+
+![](https://github.com/lagrandebuche/MTEC-2280/blob/master/TextBase.jpg?raw=true)
