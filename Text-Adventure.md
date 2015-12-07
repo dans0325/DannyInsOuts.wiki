@@ -13,7 +13,7 @@ Output: pins 4, 6, 10, 11, 12, 13 were used to connect the LCD screen
 
 ### Code
 
-[Code](https://github.com/lagrandebuche/MTEC-2280/blob/master/Text_based_Games_V7.ino)
+[![](https://github.com/lagrandebuche/MTEC-2280/blob/master/TextBase.jpg?raw=true)
 
 ### Serial code
 
