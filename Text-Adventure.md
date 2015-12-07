@@ -17,7 +17,7 @@ Output: pins 4, 6, 10, 11, 12, 13 were used to connect the LCD screen
 
 ### Serial code
 
-[https://github.com/dans0325/DannyInsOuts/blob/master/Serial%20game%20code](Serial Code)
+[Serial Code](https://github.com/dans0325/DannyInsOuts/blob/master/Serial%20game%20code)
 
 ### Conclusion
 
